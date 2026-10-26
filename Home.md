@@ -27,7 +27,7 @@ Welcome to the official documentation for the TailwindCSS theme for Backdrop CMS
 
 📚 Documentation Sections
 
-    [Installation & Setup](https://installation-&-setup/)
+    [Installation & Setup](https://github.com/shabib-m/tailwindcss/wiki/Installation-&-Setup)
 
     [Theme Configuration Guide](https://theme-configuration-guide/)
 
