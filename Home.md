@@ -1,4 +1,5 @@
 Welcome to the official documentation for the TailwindCSS theme for Backdrop CMS. This theme provides a clean, modern, and highly customizable design powered by Tailwind CSS v3, featuring built-in Dark Mode and dynamic background settings.
+
 🌟 Features
 
 Tailwind CSS v3 Integration: A utility-first CSS framework for rapid UI development.
@@ -11,7 +12,9 @@ Dynamic Breadcrumbs: Fully customizable breadcrumbs with options to hide the "Ho
 
 Responsive Design: Mobile-first approach, perfectly adapting to all screen sizes.
 
+
 🚀 Quick Start (Installation)
+
 
 Download the theme and place it in your Backdrop CMS themes/ directory.
 
