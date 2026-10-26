@@ -26,8 +26,8 @@ Welcome to the official documentation for the TailwindCSS theme for Backdrop CMS
     Configure the theme via Appearance > Settings > TailwindCSS.
 
 📚 Documentation Sections
-
-    [Installation & Setup](https://github.com/shabib-m/tailwindcss/wiki/Installation-&-Setup)
+    
+[Installation-&-Setup](https://github.com/shabib-m/tailwindcss/wiki/Installation-&-Setup)
 
     [Theme Configuration Guide](https://theme-configuration-guide/)
 
