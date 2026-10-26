@@ -29,7 +29,7 @@ Welcome to the official documentation for the TailwindCSS theme for Backdrop CMS
     
 [Installation-&-Setup](https://github.com/shabib-m/tailwindcss/wiki/Installation-&-Setup)
 
-    [Theme Configuration Guide](https://theme-configuration-guide/)
+[Theme Configuration Guide](https://github.com/shabib-m/tailwindcss/wiki/Theme-Configuration-Guide)
 
     [Developer Guide](https://developer-guide/)
 
