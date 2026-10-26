@@ -31,9 +31,9 @@ Welcome to the official documentation for the TailwindCSS theme for Backdrop CMS
 
 [Theme Configuration Guide](https://github.com/shabib-m/tailwindcss/wiki/Theme-Configuration-Guide)
 
-    [Developer Guide](https://developer-guide/)
+[Developer Guide](https://github.com/shabib-m/tailwindcss/wiki/Developer-Guide)
 
-    [Frequently Asked Questions (FAQ)](https://frequently-asked-questions/)
+[Frequently Asked Questions (FAQ)](https://github.com/shabib-m/tailwindcss/issues)
 
 📸 Screenshots
 <img width="1349" height="1738" alt="screenshot" src="https://github.com/user-attachments/assets/523f4f35-8537-442c-9855-a6fb24d95959" />
